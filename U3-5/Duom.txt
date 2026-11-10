@@ -1,0 +1,13 @@
+﻿Liniuote;0;30;cm;30;10 
+Termometras;-10;110;°C;12;5
+Chronometras;0;60;sec;60;10
+Voltmetras;0;100;V;15;5
+Ampermetras;0;100;A;8;5
+Ruletė;0;5;m;50;10
+Termometras;-10;110;°C;12;5
+Virtuvines svarstykles;0;10;kg;50;10
+Manometras;0;10;bar;10;5
+Termometras;-10;110;°C;12;5
+Voltmetras;0;100;V;15;5
+Chronometras;0;60;sec;60;10
+Termometras;-10;110;°C;12;5

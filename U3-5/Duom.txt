@@ -1,13 +1,16 @@
-﻿Liniuotė;0;30;cm;30;10
-Siuvėjo matavimo juosta;0;150;cm;150;10
-Kambario termometras;-10;110;°C;12;10
-Lauko termometras;-10;110;°C;12;10
-Laboratorinis termometras;-10;110;°C;12;10
-Šaldytuvo termometras;-10;110;°C;12;10
-Chronometras;0;60;sec;60;10
-Laikmatis;0;60;sec;60;10
-Sporto laikmatis;0;60;sec;60;10
-Voltmetras;0;100;V;10;10
-Multimetras;0;100;V;10;10
-Ampermetras;0;10;A;10;10
-Manometras;0;10;bar;10;10
+﻿Liniuotė;0;24;cm;12;20
+Siuvėjo matavimo juosta;0;90;cm;18;50
+Kambario termometras;-10;40;°C;10;50
+Chronometras;0;120;sec;24;50
+Lauko termometras;-20;60;°C;16;50
+Laboratorinis termometras;-30;70;°C;20;50
+Voltmetras;0;80;V;16;50
+Šaldytuvo termometras;-25;35;°C;12;50
+Chronometras;0;90;sec;15;60
+Laikmatis;0;75;sec;15;50
+Laikmatis;0;48;sec;12;40
+Voltmetras;0;120;V;24;50
+Multimetras;0;60;V;12;50
+Ampermetras;0;12;A;12;10
+Manometras;0;16;bar;8;20
+Voltmetras;0;150;V;30;50

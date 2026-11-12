@@ -111,7 +111,7 @@ namespace U3_5
         }
 
         /// <summary>
-        /// Apskaičiuoja mažiausios padalos vertę (absoliutine reikšme)
+        /// Apskaičiuoja mažiausios padalos vertę
         /// </summary>
         /// <returns>Mažiausios padalos vertė</returns>
         public double MaziausiaPadala()
@@ -124,12 +124,10 @@ namespace U3_5
         /// </summary>
         /// <param name="p1">Pirmasis prietaisas</param>
         /// <param name="p2">Antrasis prietaisas</param>
-        /// <returns>True, jei pirmojo prietaiso diapazonas mažesnis arba lygus antrojo</returns>
+        /// <returns>True jei pirmojo prietaiso diapazonas mažesnis arba lygus antrojo</returns>
         public static bool operator <=(Prietaisas p1, Prietaisas p2)
         {
-            int r1 = Math.Abs(p1.vRiba - p1.aRiba);
-            int r2 = Math.Abs(p2.vRiba - p2.aRiba);
-            return r1 <= r2;
+            return (p1.aRiba < p2.aRiba) || (p1.aRiba == p2.aRiba && p1.vRiba <= p2.vRiba);
         }
 
         /// <summary>
@@ -137,12 +135,10 @@ namespace U3_5
         /// </summary>
         /// <param name="p1">Pirmasis prietaisas</param>
         /// <param name="p2">Antrasis prietaisas</param>
-        /// <returns>True, jei pirmojo prietaiso diapazonas didesnis arba lygus antrojo</returns>
+        /// <returns>True jei pirmojo prietaiso diapazonas didesnis arba lygus antrojo</returns>
         public static bool operator >=(Prietaisas p1, Prietaisas p2)
         {
-            int r1 = Math.Abs(p1.vRiba - p1.aRiba);
-            int r2 = Math.Abs(p2.vRiba - p2.aRiba);
-            return r1 >= r2;
+            return (p1.aRiba > p2.aRiba) || (p1.aRiba == p2.aRiba && p1.vRiba >= p2.vRiba);
         }
 
         /// <summary>
@@ -357,10 +353,9 @@ namespace U3_5
             prietaisai.Atrinkti(verte, atrinkti);
 
             // Atrinktų prietaisų rikiavimas pagal matavimo ribas didėjimo tvarka
-            atrinkti.Rikiuoti();
-
             if (atrinkti.Imti() > 0)
             {
+                atrinkti.Rikiuoti();
                 Spausdinti(atrinkti, CFr, "\nAtrinkti ir surikiuoti prietaisai:");
             }
             else
@@ -415,8 +410,8 @@ namespace U3_5
             {
                 fr.WriteLine(antraste);
                 fr.WriteLine(new string('-', 84));
-                fr.WriteLine("        Pavadinimas         | Apatinė | Viršutinė | Matavimo | Didžiosios | Mažosios |\n" +
-                             "                            |  riba   |    riba   | vienetai |  padalos   |  padalos |");
+                fr.WriteLine("      Pavadinimas         | Apatinė | Viršutinė | Matavimo | Didžiosios | Mažosios |\n" +
+                             "                          |  riba   |    riba   | vienetai |  padalos   |  padalos |");
                 fr.WriteLine(new string('-', 84));
 
                 for (int i = 0; i < prs.Imti(); i++)
